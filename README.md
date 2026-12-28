@@ -7,7 +7,7 @@ Instagram OSINT — give it a username, get the comments and reel likes back.
 <p align="center">
   <a href="#"><img src="https://img.shields.io/badge/SKY%20GRAM-Instagram%20OSINT-8A2BE2?style=for-the-badge&logo=instagram&logoColor=white" alt="SKY GRAM"></a>
   <img src="https://img.shields.io/badge/python-3.9%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/license-MIT-green?style=for-the-badge" alt="License">
+  <img src="https://img.shields.io/badge/license-custom--no--redistribution-orange?style=for-the-badge" alt="License">
   <img src="https://img.shields.io/badge/cookies-no--persistence-informational?style=for-the-badge" alt="No cookie persistence">
   <img src="https://img.shields.io/badge/built%20by-sky%20eyes-black?style=for-the-badge&logo=skycharts&logoColor=white" alt="made by sky eyes">
 </p>
@@ -99,9 +99,13 @@ stored, and the repository can never leak them.
 ## Legal
 
 Educational / research OSINT only. Use it on accounts you have a right to
-investigate, within Instagram's Terms of Service and your local law. The
-authors are not responsible for misuse.
+investigate, within Instagram's Terms of Service and your local law. You run
+this tool at your own risk and under your own responsibility — the author is
+not liable for how it is used or for any consequence.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+This software is **not free to redistribute**. You may not re-upload, mirror,
+fork into a public account, or otherwise re-share it under your own name or
+account, and you may not present it as your own work. You may use it,
+lawfully, as-is. See [LICENSE](LICENSE) for the full terms.
